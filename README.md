@@ -1,3 +1,8 @@
+# 💫 Hi 👋, I'm Roshan Kumar Sahu
+**A passionate Software Engineer || Data Science & Machine Learning Engineer || from Ranchi Jharkhand**
+
+Email Me 👉 ✉️ **roshankrsahu2005@gmail.com** For Collaboration/Project or Anything Else. 😊😊
+
 
 ## 🌐 Socials:
 [![Facebook](https://img.shields.io/badge/Facebook-%231877F2.svg?logo=Facebook&logoColor=white)](https://facebook.com/https://www.facebook.com/share/1928bGVbwM/) [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/https://www.instagram.com/_itz_roshan_the_rock_?utm_source=qr&igsh=MTY1NTZwM2YyOGU3aw==) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/roshankumarsa-hu) [![X](https://img.shields.io/badge/X-black.svg?logo=X&logoColor=white)](https://x.com/na) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:roshankrsahu2005@gmail.com) 
